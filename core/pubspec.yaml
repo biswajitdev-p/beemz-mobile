@@ -1,0 +1,19 @@
+name: core
+
+environment:
+  sdk: ">=2.16.2 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  equatable: ^2.0.3
+  provider: ^6.0.2
+  helpers:
+    path: ../helpers
+  network:
+    path: ../network_lib
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^1.0.4

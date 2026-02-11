@@ -1,0 +1,4 @@
+/Users/biswajit/Downloads/beemz-mobile_tl_11092024-feature-email-verfication/android/buildSrc/src/main/kotlin/AppConfig.kt
+/Users/biswajit/Downloads/beemz-mobile_tl_11092024-feature-email-verfication/android/buildSrc/src/main/kotlin/Libs.kt
+/Users/biswajit/Downloads/beemz-mobile_tl_11092024-feature-email-verfication/android/buildSrc/src/main/kotlin/AppSigningConfig.kt
+/Users/biswajit/Downloads/beemz-mobile_tl_11092024-feature-email-verfication/android/buildSrc/src/main/kotlin/BuildPlugins.kt

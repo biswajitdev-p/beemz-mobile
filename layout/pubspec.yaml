@@ -1,0 +1,21 @@
+name: layout
+
+environment:
+  sdk: ">=2.12.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cached_network_image: ^3.2.3
+  flutter_svg: ^1.1.6
+  lottie: ^2.2.0
+  path: ^1.8.1
+  gap: ^3.0.1
+  resources:
+    path: ../resources
+
+dev_dependencies:
+  flutter_lints: ^2.0.1
+
+flutter:
+  uses-material-design: true

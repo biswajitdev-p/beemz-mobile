@@ -1,0 +1,234 @@
+{
+  "project_info": {
+    "project_number": "966159291786",
+    "project_id": "beem-341121",
+    "storage_bucket": "beem-341121.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:966159291786:android:ff6ef321d48c7605bae473",
+        "android_client_info": {
+          "package_name": "com.beem.elaunch"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "966159291786-1mhk7e7n28ciqpefgk8e5i0r2i7n3iki.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.beem.elaunch",
+            "certificate_hash": "0f51830a75bd17d81c7f51e95498ffa6ca36e79a"
+          }
+        },
+        {
+          "client_id": "966159291786-menp4hv1aof8bkg0snpsbbdn639g5tpo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.beem.elaunch",
+            "certificate_hash": "4d9415a748d45e556f1a8c8dd55ee311eaf4b93e"
+          }
+        },
+        {
+          "client_id": "966159291786-o4ciklla16u0ug26va39vttvek4pc6kq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.beem.elaunch",
+            "certificate_hash": "23321a27c3500f7bfe6c88c298a7144d1f539975"
+          }
+        },
+        {
+          "client_id": "966159291786-pk8s79e93serfdqo6q46c93fkvgriiu2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.beem.elaunch",
+            "certificate_hash": "702f628271da6e40857245126c7dfaf69c0b9343"
+          }
+        },
+        {
+          "client_id": "966159291786-rcdf8h1lqqfhpbdhddcj3f7js0nsv94e.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.beem.elaunch",
+            "certificate_hash": "bd888549afd80a0d34381679b78772f065f0f503"
+          }
+        },
+        {
+          "client_id": "966159291786-tg5bstrr5v0l5n1vghh6pf1jcam5gq3r.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.beem.elaunch",
+            "certificate_hash": "6cc14f5dce7796562321aca41d6d6f445507932d"
+          }
+        },
+        {
+          "client_id": "966159291786-r8ebqa04lne7h16tv1glhnlvtclqeesc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9TFopQng7upBQa4fY8c8--o8JzYD-3VI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "966159291786-keilsqu99e42kg78jmj4uc08m1q95e1v.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "966159291786-brcenj49b9a2ht303gcu3f329svijq1n.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.beemxyz"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:966159291786:android:16b5747072fe7669bae473",
+        "android_client_info": {
+          "package_name": "com.beemxyz"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "966159291786-0qm1s87tf599g7r5f9rr1qm9ebilo0p7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.beemxyz",
+            "certificate_hash": "bd888549afd80a0d34381679b78772f065f0f503"
+          }
+        },
+        {
+          "client_id": "966159291786-1t2f5l940bd7fvubiml9vl4c5djv2kmf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.beemxyz",
+            "certificate_hash": "23321a27c3500f7bfe6c88c298a7144d1f539975"
+          }
+        },
+        {
+          "client_id": "966159291786-2q97tquvcvv1m1bsh58g494bi2582eu8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.beemxyz",
+            "certificate_hash": "0f51830a75bd17d81c7f51e95498ffa6ca36e79a"
+          }
+        },
+        {
+          "client_id": "966159291786-5t14fci399atgqsate8o7lg0nvjgfaoc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.beemxyz",
+            "certificate_hash": "e211c2128dcda54d66c85f8629a8b8ce6d8e69be"
+          }
+        },
+        {
+          "client_id": "966159291786-82jdoe0c0asu87430ivhamvhm0fbros4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.beemxyz",
+            "certificate_hash": "beb176f5c0047c9da460a60aa0a93fce7739ceaf"
+          }
+        },
+        {
+          "client_id": "966159291786-a5is81cg6qopj46n948ogl5cockbfqk3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.beemxyz",
+            "certificate_hash": "80d43449cc8d49b4f9558db1b209263750e3e557"
+          }
+        },
+        {
+          "client_id": "966159291786-e8n3mktbvg942pkf9j5lh7d8hqkk16do.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.beemxyz",
+            "certificate_hash": "e519954d28daa9accc2248d4a82b97d39ce6ffe9"
+          }
+        },
+        {
+          "client_id": "966159291786-fjk1g79mngc768ukbocuf8a6lej2gciq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.beemxyz",
+            "certificate_hash": "52f3f0e180d0e7f2a743a3ef56abdae14b4ce58f"
+          }
+        },
+        {
+          "client_id": "966159291786-gmaj7jre2fpu6caalkcri1k8ilqk6joe.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.beemxyz",
+            "certificate_hash": "702f628271da6e40857245126c7dfaf69c0b9343"
+          }
+        },
+        {
+          "client_id": "966159291786-k19n3bp4vuvmea070mjmdolv1aut464o.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.beemxyz",
+            "certificate_hash": "901f1cc6dfc2a54ef1fd65a03ff9ab5cdb2bd107"
+          }
+        },
+        {
+          "client_id": "966159291786-m7uilrh0j34o9jl193lr9li1bhuv7a4p.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.beemxyz",
+            "certificate_hash": "6cc14f5dce7796562321aca41d6d6f445507932d"
+          }
+        },
+        {
+          "client_id": "966159291786-tetv3apan3ra744ii98tsk69o6t0eg9b.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.beemxyz",
+            "certificate_hash": "eccf33c68b4e480cf41d4eb160795460d5aadec2"
+          }
+        },
+        {
+          "client_id": "966159291786-vlbanu8k9o9e8p1kv4427cvuohmq0ktp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.beemxyz",
+            "certificate_hash": "bd22c456bd28860adcfe630a79d965bcca75bead"
+          }
+        },
+        {
+          "client_id": "966159291786-r8ebqa04lne7h16tv1glhnlvtclqeesc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9TFopQng7upBQa4fY8c8--o8JzYD-3VI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "966159291786-keilsqu99e42kg78jmj4uc08m1q95e1v.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "966159291786-brcenj49b9a2ht303gcu3f329svijq1n.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.beemxyz"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

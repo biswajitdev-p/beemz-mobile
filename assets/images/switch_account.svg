@@ -1,0 +1,15 @@
+<svg fill="none" height="30" viewBox="0 0 30 30" width="30"
+    xmlns="http://www.w3.org/2000/svg">
+    <circle cx="15" cy="15" fill="white" r="15" />
+    <g clip-path="url(#clip0_2020_19151)">
+        <path
+            d="M17.6667 17.6667V15L21 18.3334L17.6667 21.6667V19H9.66667V17.6667H17.6667ZM12.3333 8.33337V10.9994L20.3333 11V12.3334H12.3333V15L9 11.6667L12.3333 8.33337Z"
+            fill="#6200EE" />
+    </g>
+    <defs>
+        <clipPath id="clip0_2020_19151">
+            <rect fill="white" height="16" transform="translate(7 7)"
+                width="16" />
+        </clipPath>
+    </defs>
+</svg>

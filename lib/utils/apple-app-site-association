@@ -1,0 +1,23 @@
+{
+    "activitycontinuation": {
+        "apps": [
+            "VNS243G28P.com.beemxyz"
+        ]
+    },
+    "webcredentials": {
+        "apps": [
+            "VNS243G28P.com.beemxyz"
+        ]
+    },
+    "applinks": {
+        "apps": [],
+        "details": [
+            {
+                "appID": "VNS243G28P.com.beemxyz",
+                "paths": [
+                    "*"
+                ]
+            }
+        ]
+    }
+}
